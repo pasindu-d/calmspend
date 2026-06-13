@@ -1,0 +1,37 @@
+{
+  "name": "Budget",
+  "type": "object",
+  "properties": {
+    "month": {
+      "type": "string",
+      "description": "Month in YYYY-MM format"
+    },
+    "total_budget": {
+      "type": "number",
+      "description": "Total monthly budget"
+    },
+    "category_limits": {
+      "type": "array",
+      "description": "Budget limits per category",
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string"
+          },
+          "limit": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "currency": {
+      "type": "string",
+      "default": "USD"
+    }
+  },
+  "required": [
+    "month",
+    "total_budget"
+  ]
+}
